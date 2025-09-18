@@ -1,0 +1,1655 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-size: 1.2rem;
+}
+/* main */
+#main {
+    width: 100%;
+}
+
+/* Default: Desktop */
+#footer1,
+.footer-end {
+  display: block;
+}
+
+footer {
+  display: none;
+}
+
+
+/*logo*/
+
+.navbar {
+    width: 100%;
+    transition: .5s;
+   box-shadow: rgba(0, 255, 153, 0.29) 0px 30px 60px -12px, rgba(16, 255, 243, 0.3) 0px 18px 36px -18px; 
+   display: flex;
+   margin: auto;
+   position:sticky;
+   z-index: 100;
+}
+
+.navbar:hover {
+    box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+-webkit-box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+-moz-box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+
+transition: .6s;
+}
+
+.nav-left img {
+  width: 6.175rem;
+  height: 3rem;
+}
+
+
+
+/* nav left */
+.nav-left {
+    display: flex;
+    margin-left: 8rem;
+}
+
+.nav-left ul {
+    display: flex;
+    list-style-type: none;
+}
+
+li {
+    display: flex;
+    list-style: none;
+    padding: 1rem 1rem 1rem;
+    font-size: .82rem;
+    font-family: 'Noto sans', sans-serif;
+    color: black;
+}
+
+li:hover {
+    color:rgb(72, 154, 242);
+    cursor: pointer;
+    font-weight: 500;
+}
+
+
+/* nav right */
+.navright {
+   display: flex;
+ margin-left: 13rem;
+ margin-right: 2rem;
+}
+
+.navright h5 {
+    padding: 1rem 1rem 1rem;
+    font-size: 1rem;
+    font-family: 'Noto sans', sans-serif;
+    color: black;
+    font-weight: 400;
+}
+
+.navright button {
+    background-color: rgb(0, 101, 255);
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 101, 255);
+   font-size: 1vw;
+    padding: 0.5rem 1.2rem;
+    font-weight: 400;
+    margin-right: 0rem;
+    max-width: 80%;   
+}
+
+.navright button:hover {
+    background-color: blue;
+    border: 2px solid blue;
+    transition: .6s;
+    cursor: pointer;
+}
+
+.menu {
+    display: none;
+}
+
+
+/* Promotional */
+
+
+.promotional {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    background-color: #D7E3FF;
+}
+
+.promotional p {
+    font-size: .8rem;
+    padding: 1rem;
+   font-family: 'Noto sans', sans-serif;
+}
+
+
+.promotional a {
+    font-size: .8rem;
+    font-family: 'Noto sans', sans-serif;
+    color: blue;
+}
+
+
+/* hero */
+#hero {
+    width: 100%;
+    display: flex;
+    height: 100vh;
+    background: #F2F2F2;
+}
+
+.left {
+    width: 50%;
+    font-family:'Outfit' ;
+   padding: 1.6rem 2rem 0 6rem;
+    margin-top: 5rem;
+}
+
+.left h3 {
+font-size: 2.6rem;
+font-weight: 500;
+}
+
+.left p {
+    font-size: 1.2rem;
+    font-weight: 300;
+    margin-top: 1rem;
+}
+
+input[type="email"] {
+  width: 16.75rem;       /* how wide */
+  padding: .738rem;      /* inner spacing */
+  font-size: 16px;    /* text size */
+  border: 1px solid #bbbaba; /* border color/width */
+  border-radius: 4px; /* rounded corners */
+  outline: none;      /* removes blue outline */
+  margin-top: .6rem;
+}
+
+input::placeholder {
+    color: rgb(151, 151, 151);
+    font-weight: 400;
+}
+
+.left button {
+    color: white;
+    background-color: rgb(32, 108, 249);
+    border: 2px solid rgb(32, 108, 249) ;
+    padding: .6rem;
+    border-radius: 8px;
+    font-size: .8rem;
+    margin-left: .8rem;
+}
+
+.left button:hover {
+    background-color: rgb(5, 69, 188);
+
+    border: 2px solid rgb(5, 82, 225);
+
+    transition: .5s;
+
+    cursor: pointer;
+}
+
+#par1 {
+    font-size: .9rem;
+    margin-top: 1.5rem;
+}
+
+.left a {
+   font-size: .9rem;
+   color: rgb(20, 82, 174);
+}
+
+/* video here */
+.right {
+    width: 50%;
+}
+
+
+.right video {
+    width: 80%;
+    height: 100vh;
+}
+
+.anc a {
+    color: blue;
+    font-size: 1rem;
+}
+
+
+/* Productive */
+.productive {
+    width: 100%;
+}
+
+.productive h6 {
+    font-family: 'Outfit';
+    margin-left: 4rem;
+    padding: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: .8rem;
+}
+
+.productive h2 {
+    font-family: 'Outfit';
+    margin-left: 4rem;
+    font-size: 2rem;
+}
+
+.productive p {
+    margin-left: 4rem;
+    font-family: 'Outfit';
+    font-size: 1rem;
+    margin-right: 30rem;
+}
+
+#sections {
+    width: 100%;
+    display: flex;
+}
+
+.sect1 {
+    width: 50%;
+}
+
+/*Inbox*/
+.sec1, .sec2, .sec3 {
+  margin-left: 4rem;
+  margin-top: 2rem;
+  margin-right: 9rem;
+  padding: 1rem;
+}
+
+.sec1 {
+    border-left: 10px solid rgb(12, 145, 227);
+    border-radius: 4px;
+    box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -webkit-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -moz-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    transition: .6s;
+}
+
+.sec1 p {
+    font-family: 'Outfit';
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: rgb(105, 105, 105);
+}
+
+.sec2 p {
+    font-family: 'Outfit';
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: rgb(105, 105, 105);
+}
+
+.sec3 p {
+    font-family: 'Outfit';
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    color: rgb(105, 105, 105);
+}
+
+.sec1 h3 {
+    font-family: 'Outfit';
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.sec2 h3 {
+    font-family: 'Outfit';
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.sec3 h3 {
+    font-family: 'Outfit';
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.sec1:hover{
+    border-left: 10px solid rgba(2, 81, 129, 0.763);
+    border-radius: 4px;
+    box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -webkit-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -moz-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    transition: .4s;
+    cursor: pointer;
+}
+
+.sec2:hover{
+    border-left: 10px solid rgb(12, 227, 87);
+    border-radius: 4px;
+    box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -webkit-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -moz-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+     transition: .4s;
+     cursor: pointer;
+}
+
+.sec3:hover{
+    border-left: 10px solid rgb(195, 227, 12);
+    border-radius: 4px;
+    box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -webkit-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -moz-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+     transition: .4s;
+     cursor: pointer;
+}
+
+/* Imaes Section */
+
+.sect2 {
+    width: 45%;
+}
+
+.sect2 img {
+    width:100%;
+   margin-right: 2rem;
+   margin-top: 2rem;
+}
+
+/*Images end*/
+
+/*blue box*/
+
+#message {
+    width: 100%;
+    background-color: rgb(32, 108, 249);
+    max-height: 40rem;
+    min-height: 7rem;
+    margin-top: 3rem;
+}
+
+#message h2 {
+    font-family: 'Outfit';
+    color: white;
+    padding-top: 3.2rem;
+    font-size: 2rem;
+    font-weight: 800;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+#message p {
+    font-family: 'Outfit';
+    color: white;
+    padding: 0 10rem 0 10rem;
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+.msgt {
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    flex-direction: row;
+}
+
+.msg1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    background-color: white;       /* White card */
+    font-family: 'Outfit';
+    border-radius: 12px;
+    margin: 2rem auto;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Soft shadow */
+}
+
+.msgimg {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.msgimg img {
+    width: 90%;
+    border-radius: 8px;
+}
+
+.msgt {
+    flex: 1;
+    display: flex;
+    flex-direction: column;   /* Stack heading + para */
+    justify-content: center;
+    padding-left: 2rem;
+    color: #172B4D;  /* Trello text color */
+}
+
+.msgt h5 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+ #p6 {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #000000;  /* softer gray */
+    font-weight: 300;
+}
+
+/* Shared box styles */
+.msgbox {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 80%;
+    background-color: white;
+    font-family: 'Outfit';
+    border-radius: 12px;
+    margin: 2rem auto;
+    padding: 2rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+/* First box → image left */
+.msg1 {
+    flex-direction: row;
+}
+
+/* Second box → image right */
+.msg2 {
+    flex-direction: row-reverse;
+}
+
+.msgimg {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.msgimg img {
+    width: 90%;
+    border-radius: 8px;
+}
+
+.msgt {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 2rem;
+    color: #172B4D;
+}
+
+.msgt h5 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.msgt h6 {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #000000;
+    font-weight: 300;
+}
+
+.work {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 2rem 0 0rem 0;
+    margin-top: 9rem;
+    margin-bottom: 0;
+}
+
+.work h6 {
+    font-family: 'Outfit';
+    margin-left: 4rem;
+    padding: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: .8rem;
+}
+
+.work h2 {
+    font-family: 'Outfit';
+    margin-left: 4rem;
+    font-size: 2rem;
+}
+
+.work p {
+    margin-left: 4rem;
+    font-family: 'Outfit';
+    font-size: 1rem;
+    margin-right: 38rem;
+    margin-top: 1.5rem;
+}
+
+.work-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    gap: 1.3rem;
+}
+
+/*Integration*/
+.integration {
+    width: 26%;
+    margin-top: 3rem;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    gap: 1rem;
+}
+
+.integration img {
+    margin: 1rem;
+}
+
+.integration h2 {
+    font-family: 'Outfit';
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+.integration p {
+    font-family: 'Outfit';
+    padding: 0 1rem 1rem 1rem;
+    font-size: .9rem;
+    color: rgb(105, 105, 105);
+}
+
+.integration button {
+    background-color: rgb(255, 255, 255);
+    color:  black;
+    border: 1px solid rgb(32, 108, 249);
+    padding: .8rem;
+    border-radius: 8px;
+    font-size: .8rem;
+    margin: 1rem;
+    margin-bottom: 2rem;
+}
+
+.card-mirroring {
+    width: 26%;
+    margin-top: 3rem;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+    gap: 1rem;
+}
+
+.card-mirroring img {
+    margin: 1rem;
+}
+
+.card-mirroring h2 {
+    font-family: 'Outfit';
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+.card-mirroring p {
+    font-family: 'Outfit';
+    padding: 0 1rem 1rem 1rem;
+    font-size: .9rem;
+    color: rgb(105, 105, 105);
+}
+
+.card-mirroring button {
+    background-color: rgb(255, 255, 255);
+    color:  black;
+    border: 1px solid rgb(32, 108, 249);
+    padding: .8rem;
+    border-radius: 8px;
+    font-size: .8rem;
+    margin: 1rem;
+    margin-bottom: 2rem;
+}
+
+/* Automation */
+.automation {
+    width: 26%;
+    margin-top: 3rem;
+    background-color: #f5f5f5;
+    border-radius: 8px;
+}
+
+.automation img {
+    margin: 1rem;
+}
+
+.automation h2 {
+    font-family: 'Outfit';
+    padding: 1rem;
+    font-size: 1.2rem;
+}
+.automation p {
+    font-family: 'Outfit';
+    padding: 0 1rem 1rem 1rem;
+    font-size: .9rem;
+    color: rgb(105, 105, 105);
+}
+
+.automation button {
+    background-color: rgb(255, 255, 255);
+    color:  black;
+    border: 1px solid rgb(32, 108, 249);
+    padding: .8rem;
+    border-radius: 8px;
+    font-size: .8rem;
+    margin: 1rem;
+    margin-bottom: 2rem;
+}
+
+.integration button:hover,
+.card-mirroring button:hover,   
+.automation button:hover {
+    background-color: rgb(122, 168, 255);
+    color: white;
+    border: 1px solid rgb(122, 168, 255);
+    transition: .3s;
+    cursor: pointer;
+}
+
+/* === Trello Card Styling === */
+.trello-card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 3rem auto;
+    font-family: 'Outfit', sans-serif;
+}
+
+.card {
+    display: flex;
+    width: 80%;
+    max-width: 62.5rem;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 9px 11px 22px -6px rgba(86,86,86,0.88);
+    -webkit-box-shadow: 9px 11px 22px -6px rgba(86,86,86,0.88);
+    -moz-box-shadow: 9px 11px 22px -6px rgba(86,86,86,0.88);
+}
+
+.starting  {
+    width: 100%;
+    background-color: rgb(240, 240, 240);
+    padding: 2rem 0 2rem 0;
+    margin-top: 2rem;
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.starting h2 {
+    font-family: 'Outfit';
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.pe, .pe1{
+    font-family: 'Outfit';
+    font-size: 1rem;
+    font-weight: 300;
+    margin-bottom: 1rem;
+}
+
+.starting button {
+    background-color: rgb(32, 108, 249);
+    color: white;
+    border: 2px solid rgb(32, 108, 249);
+    padding: .8rem 1.1rem;
+    border-radius: 8px;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.starting button:hover {
+    background-color: rgb(5, 69, 188);
+    border: 2px solid rgb(5, 82, 225);
+    transition: .5s;
+    cursor: pointer;
+}
+
+.starting a {
+    font-size: 1rem;
+    color: rgb(20, 82, 174);
+    display: block;
+    margin-top: 1rem;
+}
+
+.starting a:hover {
+    color: blue;
+    transition: .5s;
+    cursor: pointer;
+}
+
+.starting input[type="email"] {
+  width: 20rem;       /* how wide */
+  padding: .738rem;      /* inner spacing */
+  font-size: 16px;    /* text size */
+  border: 1px solid #bbbaba; /* border color/width */
+  border-radius: 4px; /* rounded corners */
+  outline: none;      /* removes blue outline */
+  margin-top: .6rem;
+}
+
+/* Left side (text) */
+.card1 {
+    width: 60%;
+    padding: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card1 h3 {
+    font-size: 1.2rem;
+    font-weight: 400;
+    line-height: 1.6;
+    color: #172B4D;
+    margin-bottom: 2rem;
+}
+
+.card1 h6 {
+    margin: 1rem 0 0.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #172B4D;
+}
+
+.card1 h5 {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: #6B6B6B;
+    margin-bottom: 1rem;
+}
+
+/* Footer (logo + text) */
+.card1-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 2rem;
+}
+
+.card1-footer img {
+    height: 1.875rem;
+}
+
+.card1-footer a {
+    font-size: 0.8rem;
+    color: #3468ed;
+}
+
+/* Right side (blue box) */
+.card2 {
+    width: 40%;
+    background-color: #0052CC;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.card2 h1 {
+    color: #fff;
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1.5;
+    text-align: center;
+    padding: 2rem;
+}
+.join {
+    text-align: center;
+}
+.join p {
+    font-size: 1.2rem;
+    font-weight: 400;
+    text-align: center;
+    font-family: 'Outfit';
+}
+
+.loo {
+    margin-top: 1rem;
+}
+
+.lo {
+    display: none;
+}
+
+#footer1 {
+    width: 100%;
+    background-color: #172B4D;
+    margin-bottom: 0;
+    text-align: center;
+    color: white;
+    display: flex;
+    font-family: 'Outfit';
+    gap: 1rem;
+    justify-content: center;
+    border-bottom: 1px solid rgb(225, 225, 225);
+}
+.img1 {
+    width: 100%;
+}
+
+.img11{
+ width: 8rem;
+ padding: 2rem 0 0 2rem;
+}
+
+.amc {
+    color: rgb(125, 125, 125);
+    font-size: .9rem;
+    text-decoration: none;
+}
+
+.aboutt, .jobs, .apps, .contact {
+    margin: 2rem;
+    text-align: left;
+}
+
+.aboutt h5, .jobs h5, .apps h5, .contact h5 {
+    font-size: .8rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+.aboutt p, .jobs p, .apps p, .contact p {
+    font-size: .7rem;
+    color: rgb(255, 255, 255);
+    line-height: 1.6;
+}
+
+.footer-end {
+    width: 100%;
+    background-color:#172B4D;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer1 img {
+    color: rgb(255, 255, 255);
+    margin: 0 1rem 0 2rem;
+    cursor: pointer;
+    width: 1.4rem;
+}
+
+.footer1 {
+    width: 100%;
+    display: flex;
+    font-family: 'outfit',sans-serif;
+    color: white;
+    margin-left: 1rem;
+    gap: .8rem;
+    margin-bottom: 2rem;
+    margin-top: 1rem;
+}
+
+.footer1 h6 {
+    font-size: .9rem;
+    margin: -3px 1rem 0 0;
+    cursor: pointer;
+    font-weight: 400;
+}
+
+.footer1 h6:hover {
+    color: rgb(0, 140, 255);
+    transition: .5s;
+}
+
+.footer1 p {
+    font-size: .7rem;
+    margin: 0 2rem 0 0;
+    cursor: pointer;
+    font-weight: 400;
+}
+.footer2 {
+    display: flex;
+    gap: 1rem;
+}
+.footer2 i {
+  display: flex;
+  color: white;
+  margin-right: 1rem;
+  margin-bottom: 2rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
+
+footer {
+    display: none;
+}
+
+
+@media (min-width:990px)and (max-width:1320px) {
+    #main {
+    width: 100%;
+}
+
+
+
+.navright button:hover {
+    background-color: blue;
+    border: 2px solid blue;
+    transition: .6s;
+    cursor: pointer;
+}
+
+/*logo*/
+
+.navbar {
+    width: 100%;
+    transition: .5s;
+   /*box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;;*/ 
+   display: flex;
+   margin: auto;
+   z-index: 100;
+}
+
+.nav-left img {
+  width: 6.175rem;
+  height: 3rem;
+}
+
+.navbar:hover {
+    box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+-webkit-box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+-moz-box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+
+transition: .6s;
+}
+
+/* nav left */
+.nav-left {
+    display: flex;
+    margin-left: 3rem;
+}
+
+.nav-left ul {
+    display: flex;
+    list-style-type: none;
+}
+
+li {
+    display: flex;
+    list-style: none;
+    padding: 1rem 1rem 1rem;
+    font-size: .8rem;
+    font-family: 'Noto sans', sans-serif;
+    color: black;
+}
+
+li:hover {
+    color:rgb(23, 43, 77)
+}
+
+
+/* nav right */
+.navright {
+   display: flex;
+ margin-left: 5rem;
+ margin-right: 2rem;
+}
+
+.navright h5 {
+    padding: 1rem 1rem 1rem;
+    font-size: 1rem;
+    font-family: 'Noto sans', sans-serif;
+    color: black;
+    font-weight: 400;
+}
+
+.navright button {
+    background-color: rgb(0, 101, 255);
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 101, 255);
+   font-size: 1vw;
+    padding: 0.5rem 1.2rem;
+    font-weight: 400;
+    margin-right: 0rem;
+    max-width: 80%;
+    
+}
+
+.menu {
+    display: none;
+}
+
+#hero {
+    width: 100%;
+    display: flex;
+    max-width: 130rem;
+    background: #F2F2F2;
+}
+
+.left {
+    width: 50%;
+    font-family:'Outfit' ;
+   padding: 1.6rem 2rem 0 6rem;
+    margin-top: 5rem;
+}
+
+.left h3 {
+font-size: 1.6rem;
+font-weight: 500;
+}
+
+.left p {
+    font-size: .8rem;
+    font-weight: 300;
+    margin-top: 1rem;
+}
+
+input[type="email"] {
+  width: 12.75rem;       /* how wide */
+  padding: .738rem;      /* inner spacing */
+  font-size: 16px;    /* text size */
+  border: 1px solid #bbbaba; /* border color/width */
+  border-radius: 4px; /* rounded corners */
+  outline: none;      /* removes blue outline */
+  margin-top: .6rem;
+}
+
+input::placeholder {
+    color: rgb(151, 151, 151);
+    font-weight: 400;
+}
+
+.left button {
+color: white;
+ background-color: rgb(32, 108, 249);
+     border: 2px solid rgb(32, 108, 249);
+     padding: .7rem;
+     border-radius: 8px;
+    font-size: .6rem;
+    margin-left: .8rem;
+}
+
+.left button:hover {
+    background-color: rgb(5, 69, 188);
+
+    border: 2px solid rgb(5, 82, 225);
+
+    transition: .5s;
+
+    cursor: pointer;
+}
+
+#par1 {
+    font-size: .7rem;
+    margin-top: 1.5rem;
+}
+
+.left a {
+   font-size: .7rem;
+   color: rgb(20, 82, 174);
+}
+
+/* video here */
+.right {
+    width: 50%;
+}
+
+
+.right video {
+    width: 80%;
+    height: 100vh;
+}
+
+.anc a {
+    color: blue;
+    font-size: 1rem;
+}
+
+
+
+}
+
+
+
+/* Mobile version */
+@media (max-width: 1100px) {
+        #main {
+    width: 100%;
+}
+
+
+/*logo*/
+
+.navbar {
+    width: 100%;
+    transition: .5s;
+   /*box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;;*/ 
+   display: flex;
+   margin: auto;
+}
+
+.nav-left img {
+  width: 6.175rem;
+  height: 3rem;
+}
+
+.navbar:hover {
+    box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+-webkit-box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+-moz-box-shadow: -1px 1px 12px 0px rgba(164,154,154,0.75);
+
+transition: .6s;
+}
+
+/* nav left */
+.nav-left {
+    display: flex;
+    margin-left: 3rem;
+}
+
+.nav-left ul {
+    display: flex;
+    list-style-type: none;
+    display: none;
+}
+
+li {
+    display: flex;
+    list-style: none;
+    padding: 1rem 1rem 1rem;
+    font-size: .8rem;
+    font-family: 'Noto sans', sans-serif;
+    color: black;
+}
+
+li:hover {
+    color:rgb(23, 43, 77)
+}
+
+
+/* nav right */
+.navright {
+   display: flex;
+ margin-left: 5rem;
+ margin-right: 2rem;
+}
+
+.navright button, h5 {
+    display: none;
+}
+
+ .menu {
+    display: block;
+    font-size: 1.4rem;  /* size of icon */
+    margin-left: auto; /* push it to the right */
+    cursor: pointer;
+    padding: .5rem;
+}
+
+#hero {
+    width: 100%;
+    display: flex;
+   height: 100vh;
+   background-color: #F2F2F2;
+    flex-direction: column;  /* stack the two sections */
+}
+
+.left {
+    width: 100%;
+    font-family:'Outfit' ;
+   padding: .6rem;
+    margin-top: 2rem;
+    text-align: center;  /* center the text */
+}
+
+.left h3 {
+font-size: 1.6rem;
+}
+
+.left p {
+    font-size: .8rem;
+    margin-top: 1rem;
+}
+
+input[type="email"] {
+  width: 80%;       /* how wide */
+ display: none;
+}
+
+.left button {
+    color: white;
+    background-color: rgb(32, 108, 249);
+    border: 2px solid rgb(32, 108, 249);
+    padding: .7rem;
+    border-radius: 8px;
+    font-size: .8rem;
+    margin-top: 1rem;
+    max-width: 90%;
+    min-width: 80%;
+}
+
+.left button:hover {
+    background-color: rgb(5, 69, 188);
+
+    border: 2px solid rgb(5, 82, 225);
+
+    transition: .5s;
+
+    cursor: pointer;
+}
+
+#par1 {
+    font-size: .9rem;
+    margin-top: 1rem;
+    font-weight: 400;
+}
+
+.left a {
+   font-size: .9rem;
+   color: rgb(20, 82, 174);
+   display: block;
+   margin-top: .5rem;
+}
+
+.anc a {
+    color: blue;
+    font-size: 1rem;
+    margin-top: 0;
+}
+
+.right {
+    width: 100%;
+    margin-top: 0rem;
+}
+
+.right video {
+    width: 100%;
+    margin-top: 0;
+    border-radius: 8px; /* rounded corners for better look */
+    background-color:#F2F2F2 ;
+}
+
+.productive {
+    width: 100%;
+    max-height: 100vh;
+    margin-top: 24rem;
+    margin-bottom: 1rem;
+}
+
+.productive p {
+    margin-left: 2rem;
+    font-family: 'Outfit';
+    font-size: .9rem;
+    margin-right: 2rem;
+}
+
+.productive h2 {
+    font-family: 'Outfit';
+    margin-left: 2rem;
+    font-size: 1.5rem;
+}
+
+.productive h6 {
+    font-family: 'Outfit';
+    margin-left: 2rem;
+    padding: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: .8rem;
+}
+
+#sections {
+    width: 100%;
+    display: flex;
+    flex-direction: column;  /* stack the two sections */
+}
+
+.sect1, .sect2 {
+    width: 100%;
+    margin-top: 0%;
+}
+
+.sec2, .sec3 {
+  margin-left: 2rem;
+ display: none;
+}
+
+.sec1 {
+    border-left: 10px solid rgb(12, 145, 227);
+    border-radius: 4px;
+    box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -webkit-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    -moz-box-shadow: 9px 11px 22px 3px rgba(144,141,141,0.75);
+    transition: .6s;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.sect2 {
+    width: 100%;
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+.sect2 img {
+    width:80%;
+   margin-right: 2rem;
+   margin-top: 0;
+   margin-left: 2rem;
+}
+
+#message {
+    width: 100%;
+    background-color: rgb(32, 108, 249);
+    max-height: 40rem;
+    min-height: 7rem;
+    margin-top: 3rem;
+}
+
+#message p {
+    font-family: 'Outfit';
+    color: white;
+    padding: 0 2rem 0 2rem;
+    font-size: 1rem;
+    text-align: center;
+    font-weight: 300;
+    margin-top: 0;
+}
+
+#message h2 {
+    font-family: 'Outfit';
+    color: white;
+    padding-top: 3.2rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+  .msg1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: white; /* make sure text has contrast */
+  }
+
+  .msgt {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  #h5 {
+    display: block !important;
+    color: #000 !important;
+    font-size: 1.2rem;
+    margin-bottom: .5rem;
+  }
+
+  #p6 {
+    font-size: .9rem;
+    margin-top: 0;
+    color: #333;
+  }
+
+  .msgimg img {
+    max-width: 100%;
+    height: auto;
+}
+
+#message {
+ width: 100%;
+ background-color: rgb(32, 108, 249);
+ max-height: 40rem;
+ min-height: 16rem;
+}
+
+.work {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 2rem 0 0rem 0;        margin-top: 29rem;
+    margin-bottom: 0;
+}
+
+.work h6 {
+    font-family: 'Outfit';
+    margin-left: 2.3rem;
+    padding: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: .8rem;
+}
+
+.work-box {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 3rem;
+    gap: 1.3rem;
+    flex-direction: column;  /* stack the cards */
+    align-items: center;
+}
+
+.integration, .card-mirroring, .automation {
+    width: 80%;
+    margin-top: 1rem;
+}
+
+
+
+.work h2 {
+    font-family: 'Outfit';
+    margin-left: 2.3rem;
+    font-size: 1.5rem;
+}
+
+.work p {
+    margin-left: 2.3rem;
+    font-family: 'Outfit';
+    font-size: .9rem;
+    margin-right: 2rem;
+    margin-top: 1rem;
+}
+
+/* === Trello Card Styling === */
+.trello-card {  
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 3rem auto;
+    font-family: 'Outfit', sans-serif;
+}
+
+.card {
+    display: flex;
+    width: 90%;
+    max-width: 62.5rem;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 9px 11px 22px -6px rgba(86,86,86,0.88);
+    -webkit-box-shadow: 9px 11px 22px -6px rgba(86,86,86,0.88);
+    -moz-box-shadow: 9px 11px 22px -6px rgba(86,86,86,0.88);
+    flex-direction: column;  /* stack the two sections */
+}
+
+.card1 {
+    width: 90%;
+}   
+
+.card2 {
+    width: 100%;
+    background-color: #0052CC;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+}
+
+.join {
+    text-align: center;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.join p {
+    font-size: 1rem;
+    font-weight: 400;
+    text-align: center;
+    font-family: 'Outfit';
+}
+
+.loo {
+    margin-top: 1rem;
+    display: none;
+}
+
+.lo {
+    display: block;
+    width: 6rem;
+    margin: .6rem auto;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    width: 18rem;
+}
+
+.starting {
+    width: 100%;
+    background: linear-gradient( to right, #b705b7, purple, #ff5ec7);
+    padding: 1rem 0 1rem 0;
+    margin-top: 2rem;
+    margin-bottom: 0;
+}
+
+.starting h2 {
+    font-family: 'Outfit';
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: .5rem;
+    color: white;
+}
+
+.pe {
+    display: none;
+}
+
+#par2 {
+    font-size: .8rem;
+    margin-top: .5rem;
+    color: white;
+}
+
+.ann {
+    font-size: .8rem;
+    color: rgb(99, 195, 234);
+    display: block;
+    margin-top: .5rem;
+    text-decoration: none;
+}
+
+.starting button {
+    background-color: rgb(0, 101, 255);
+    color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 101, 255);
+    padding: .8rem 1.2rem;
+    font-size: .8rem;
+    margin-top: .5rem;
+    max-width: 90%;
+    min-width: 80%;
+}
+
+
+ #footer1, .footer-end{
+    display: none;
+}
+
+footer {
+      background: linear-gradient(180deg, #0a2342, #0d2c54); /* Dark blue gradient */
+      color: white;
+      padding: 20px;
+
+      font-family: 'Outfit', sans-serif;
+}
+
+
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 15px;
+      margin-bottom: 20px;
+    }
+
+    .footer-logo {
+      width:5.93rem;
+      font-weight: bold;
+    }
+
+    .footer-login {
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .footer-section {
+      margin-bottom: 20px;
+    }
+
+    .footer-section h4 {
+      font-size: 14px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .footer-section p {
+      font-size: 13px;
+      color: #d0d0d0;
+    }
+
+    .footer-section:not(:last-child) {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 15px;
+    }
+
+    .footer-lang {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+
+    .footer-lang select {
+      margin-left: 8px;
+      background: transparent;
+      border: 1px solid #ccc;
+      color: white;
+      padding: 5px 10px;
+      font-size: 13px;
+    }
+
+    .footer-bottom p {
+      font-size: 12px;
+      margin-bottom: 8px;
+      color: #d0d0d0;
+    }
+
+   /* === Responsive Footer Handling === */
+#footer1,
+.footer-end {
+  display: none; /* hide desktop footers on mobile */
+}
+
+footer {
+  display: block; /* show the mobile footer */
+}
+
+
+}
